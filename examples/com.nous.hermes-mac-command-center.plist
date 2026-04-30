@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.nous.hermes-mac-command-center</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/a4nn_adm/github-projects/hermes-mac-command-center/.venv/bin/hermes-mac-command-center</string>
+    <string>--config</string>
+    <string>/Users/a4nn_adm/github-projects/hermes-mac-command-center/config.yaml</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>HERMES_MCC_ACTION_TOKEN</key>
+    <string>CHANGE_ME_LONG_RANDOM_TOKEN</string>
+  </dict>
+  <key>WorkingDirectory</key>
+  <string>/Users/a4nn_adm/github-projects/hermes-mac-command-center</string>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>StandardOutPath</key>
+  <string>/tmp/hermes-mac-command-center.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>/tmp/hermes-mac-command-center.err.log</string>
+</dict>
+</plist>

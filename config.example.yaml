@@ -1,0 +1,11 @@
+host: 127.0.0.1
+port: 8765
+# Prefer HERMES_MCC_ACTION_TOKEN env var instead of storing secrets here.
+action_token: null
+data_dir: ~/.hermes-mac-command-center
+hermes_command: hermes
+log_paths:
+  - ~/.hermes/logs/gateway.log
+  - ~/.hermes/logs/error.log
+allow_trigger_cron: false
+action_timeout_seconds: 30
