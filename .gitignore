@@ -1,16 +1,184 @@
+# macOS / OS metadata
 .DS_Store
-.venv/
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+.VolumeIcon.icns
+
+# Windows / Linux filesystem metadata
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.directory
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+*.temp
+
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.cert
+*.token
+*token*
+*secret*
+*secrets*
+credentials.json
+credentials.yaml
+credentials.yml
+secrets.json
+secrets.yaml
+secrets.yml
+sample_token
+
+# Project-local configuration; keep examples tracked
+config.yaml
+config.local.yaml
+config.*.yaml
+!config.example.yaml
+*.local
+*.local.*
+
+# Python bytecode / caches
 __pycache__/
 *.py[cod]
+*$py.class
+*.pyo
+*.pyd
 .pytest_cache/
-.ruff_cache/
 .mypy_cache/
-.coverage
-htmlcov/
-dist/
+.ruff_cache/
+.pyre/
+.pytype/
+.dmypy.json
+dmypy.json
+.cache/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+.virtualenv/
+.python-version
+
+# Python packaging / build artifacts
 build/
+dist/
+site/
 *.egg-info/
-config.yaml
-*.sqlite3
+.eggs/
+*.egg
+*.whl
+pip-wheel-metadata/
+MANIFEST
+
+# Test, coverage, profiling reports
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+.pytest_cache/
+.prof
+*.prof
+*.profile
+
+# Logs, runtime state, databases
 *.log
-.env
+logs/
+*.pid
+*.pid.lock
+*.seed
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.dump
+*.backup
+*.bak
+
+# Node / frontend tooling, if added later
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.yarn/
+.next/
+.nuxt/
+.svelte-kit/
+.vite/
+coverage/
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# Type checker / language server caches
+.pyright/
+
+# Launchd / local install outputs
+*.plist.local
+launchd.env
+
+# Archives and generated assets
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.gz
+*.bz2
+
+# Temporary directories
+.tmp/
+tmp/
+temp/
+out/
+
+# Docker / compose local overrides
+.docker/
+docker-compose.override.yml
+compose.override.yml
+
+# Terraform / infra state, if added later
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+
+# Keep repository metadata tracked
+!.gitignore
+!README.md
+!LICENSE
+sample_token
